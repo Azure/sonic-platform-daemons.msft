@@ -91,7 +91,7 @@ jobs:
       inputs:
         source: 'specific'
         project: 'build'
-        pipeline: 142
+        pipeline: 2511
         artifact: 'sonic-buildimage.vs'
         runVersion: 'latestFromBranch'
         runBranch: "refs/heads/202608"
